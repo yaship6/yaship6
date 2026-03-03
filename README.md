@@ -36,18 +36,11 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=radical" />
-</p>
-
----
 
 ## 🔥 Streak Stats
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME&theme=radical" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yaship6&theme=radical" />
 </p>
 
 ---
