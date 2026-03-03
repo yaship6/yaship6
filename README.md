@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Yashi</h1>
+<h1 align="center">Hey , I'm Yashi</h1>
 <h3 align="center">Computer Science Student | AI Enthusiast </h3>
 
 ---
