@@ -10,11 +10,11 @@
 
 ## 🔥 About Me
 
-- 🎓 BTech Student specializing in Artificial Intelligence  
-- 💻 Building AI & Web Development projects  
-- 🌱 Learning Advanced C++, Machine Learning & Deep Learning  
-- 💡 Interested in DSA, Full Stack & Intelligent Systems  
-- 🎯 Aspiring Software Engineer  
+🎓 BTech Student specializing in Artificial Intelligence  
+💻 Building AI & Web Development projects  
+🌱 Learning Advanced C++, Machine Learning & Deep Learning  
+💡 Interested in DSA, Full Stack & Intelligent Systems  
+🎯 Aspiring Software Engineer  
 
 ---
 
